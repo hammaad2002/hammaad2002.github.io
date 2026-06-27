@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hammad Ali Khan — Machine Learning &amp; Computer Vision</title>
+<meta name="description" content="Hammad Ali Khan — Machine learning and computer vision researcher working on robustness, adversarial ML, and self-supervised models." />
+<meta property="og:title" content="Hammad Ali Khan" />
+<meta property="og:description" content="Machine Learning & Computer Vision · Robustness and adversarial ML." />
+<meta property="og:type" content="profile" />
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&f[]=zodiak@400,500,600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#1a1a18; --ink-soft:#4a4a44; --ink-faint:#7a786f;
+    --bg:#fbfaf7; --bg-card:#ffffff; --line:#e6e3da;
+    --accent:#7a1f2b;
+    --accent-soft:#f3e9ea;
+    --maxw:760px;
+    --serif:"Zodiak",Georgia,serif;
+    --sans:"General Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans); color:var(--ink); background:var(--bg);
+    line-height:1.6; -webkit-font-smoothing:antialiased; font-size:17px;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline; text-underline-offset:3px}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px}
+
+  /* Header / nav */
+  header.site{
+    position:sticky; top:0; z-index:20;
+    background:rgba(251,250,247,.82); backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; height:60px}
+  .brand{font-family:var(--serif); font-weight:600; font-size:18px; letter-spacing:.2px}
+  .nav nav{display:flex; gap:22px}
+  .nav nav a{color:var(--ink-soft); font-size:14.5px; font-weight:500}
+  .nav nav a:hover{color:var(--accent); text-decoration:none}
+  @media(max-width:560px){.nav nav{display:none}}
+
+  /* Hero */
+  .hero{padding:72px 0 48px}
+  .hero h1{font-family:var(--serif); font-weight:600; font-size:clamp(34px,6vw,52px); line-height:1.08; letter-spacing:-.5px}
+  .hero .role{margin-top:14px; font-size:18px; color:var(--ink-soft); max-width:60ch}
+  .hero .role strong{color:var(--ink); font-weight:600}
+  .pills{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
+  .pill{font-size:13px; font-weight:500; color:var(--accent); background:var(--accent-soft);
+    border:1px solid #ecdadc; padding:5px 11px; border-radius:999px}
+  .links{display:flex; flex-wrap:wrap; gap:18px; margin-top:26px; font-size:14.5px; font-weight:500}
+  .links a{display:inline-flex; align-items:center; gap:6px; color:var(--ink-soft)}
+  .links a:hover{color:var(--accent); text-decoration:none}
+
+  /* Sections */
+  section{padding:34px 0; border-top:1px solid var(--line)}
+  section h2{font-family:var(--serif); font-weight:600; font-size:22px; margin-bottom:18px; letter-spacing:.2px}
+  section p{color:var(--ink-soft); margin-bottom:14px}
+  section p:last-child{margin-bottom:0}
+  .lead{color:var(--ink)}
+
+  /* Research interests grid */
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--bg-card); border:1px solid var(--line); border-radius:12px; padding:16px 18px}
+  .card h3{font-size:15.5px; font-weight:600; color:var(--ink); margin-bottom:6px}
+  .card p{font-size:14.5px; margin:0; line-height:1.55}
+
+  /* Timeline / experience */
+  .item{display:grid; grid-template-columns:130px 1fr; gap:18px; padding:14px 0; border-bottom:1px dashed var(--line)}
+  .item:last-child{border-bottom:none}
+  .item .when{font-size:13.5px; color:var(--ink-faint); font-weight:500; padding-top:2px}
+  .item h3{font-size:16.5px; font-weight:600; color:var(--ink)}
+  .item .org{font-size:14px; color:var(--accent); font-weight:500; margin:1px 0 8px}
+  .item ul{margin:0; padding-left:18px}
+  .item li{font-size:14.5px; color:var(--ink-soft); margin-bottom:5px; line-height:1.5}
+  @media(max-width:560px){.item{grid-template-columns:1fr; gap:4px}.item .when{padding-top:0}}
+
+  /* Publications */
+  .pub{padding:13px 0; border-bottom:1px dashed var(--line)}
+  .pub:last-child{border-bottom:none}
+  .pub .t{font-size:15.5px; font-weight:600; color:var(--ink)}
+  .pub .m{font-size:13.5px; color:var(--ink-faint); margin-top:3px}
+  .pub .d{font-size:14.5px; color:var(--ink-soft); margin-top:6px; line-height:1.5}
+
+  footer{padding:38px 0 56px; border-top:1px solid var(--line); color:var(--ink-faint); font-size:13.5px}
+  footer a{color:var(--ink-soft)}
+  .icon{width:15px; height:15px; stroke:currentColor; fill:none; stroke-width:1.8}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <span class="brand">Hammad Ali Khan</span>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#publications">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="top" style="border-top:none">
+    <h1>Hammad Ali Khan</h1>
+    <p class="role">
+      Machine learning and computer vision practitioner working on the <strong>robustness and reliability</strong>
+      of deep learning systems — adversarial ML, self-supervised models, and real-world deployment.
+    </p>
+    <div class="pills">
+      <span class="pill">Adversarial ML &amp; Robustness</span>
+      <span class="pill">Self-Supervised Learning</span>
+      <span class="pill">Computer Vision</span>
+      <span class="pill">Domain Generalization</span>
+      <span class="pill">Autonomous Driving / Perception</span>
+    </div>
+    <div class="links">
+      <a href="mailto:hammadalikhan2002@gmail.com">
+        <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        hammadalikhan2002@gmail.com
+      </a>
+      <a href="https://github.com/hammaad2002" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6 0C7.2 4.3 6.1 4.6 6.1 4.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.7 11c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V23"/></svg>
+        github.com/hammaad2002
+      </a>
+      <a href="https://www.linkedin.com/in/hammad02" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-3a2 2 0 0 1 4 0v3"/></svg>
+        linkedin.com/in/hammad02
+      </a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="lead">
+      I am a data scientist and ML engineer from Karachi, Pakistan, with an electrical engineering background
+      from NED University of Engineering &amp; Technology. My work sits at the intersection of deep learning,
+      computer vision, and trustworthy AI.
+    </p>
+    <p>
+      I am most drawn to a simple question: when do modern models actually fail, and how do we make them
+      hold up under shift, perturbation, and incomplete information? My undergraduate research uncovered a
+      transferable adversarial vulnerability shared across self-supervised speech models and then built a
+      signal-processing-driven defense to detect those attacks. In industry, I now build and harden perception
+      pipelines for autonomous-driving systems, where robustness is not optional.
+    </p>
+  </section>
+
+  <section id="research">
+    <h2>Research Interests</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Robustness &amp; Adversarial ML</h3>
+        <p>Discovering and quantifying failure modes of deep models, and designing defenses against adversarial and natural perturbations.</p>
+      </div>
+      <div class="card">
+        <h3>Self-Supervised &amp; Pretrained Models</h3>
+        <p>Understanding shared representations in self-supervised models and the vulnerabilities that transfer across them.</p>
+      </div>
+      <div class="card">
+        <h3>Domain Generalization</h3>
+        <p>Helping vision models generalize across sensors, styles, and domains without costly retraining — including via differentiable ISP.</p>
+      </div>
+      <div class="card">
+        <h3>Perception for Autonomy</h3>
+        <p>Real-time, hardware-aware perception and localization for autonomous-driving stacks, with an emphasis on empirical validation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience &amp; Education</h2>
+
+    <div class="item">
+      <div class="when">Nov 2023 — Present</div>
+      <div>
+        <h3>Data Scientist</h3>
+        <div class="org">Covolv.ai</div>
+        <ul>
+          <li>Build Python tooling that analyzes requirements and generates optimized sensor configurations for ADAS features.</li>
+          <li>Migrated performance-critical components from Python to modern C++ for real-time constraints; integrated ICP-based localization into a ROS2 autonomous-driving stack.</li>
+          <li>Deploy ML/DL inference on embedded platforms (Qualcomm AI Engine SDK, OpenCL) and NVIDIA (TensorRT, CUDA), with hardware-aware quantization.</li>
+          <li>Explored differentiable image signal processing (ISP) to improve model generalization across heterogeneous camera sensors.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">2019 — 2023</div>
+      <div>
+        <h3>B.E. Electrical Engineering</h3>
+        <div class="org">NED University of Engineering &amp; Technology, Karachi</div>
+        <ul>
+          <li>Final-year research: vulnerability assessment of end-to-end ASR models via adversarial examples.</li>
+          <li>Identified a transferability vulnerability in wav2vec 2.0 (~80% transferred-attack accuracy) and built a signal-processing + ML defense reaching above 90% detection accuracy across four attack types.</li>
+        </ul>
+      </div>
+    </div>
+
+  </section>
+
+  <section id="publications">
+    <h2>Selected Publications &amp; Projects</h2>
+    <div class="pub">
+      <div class="t">Solar Irradiance Forecasting Using Deep Learning Techniques</div>
+      <div class="m">Conference paper · RNN / LSTM / GRU / TCN comparison</div>
+      <div class="d">Comparative analysis of state-of-the-art models for very short-term solar irradiance forecasting; LSTM achieved a 99.3% R² on the Karachi dataset.</div>
+    </div>
+    <div class="pub">
+      <div class="t">Adversarial Vulnerability of End-to-End ASR Models (Final Year Project)</div>
+      <div class="m">Team lead · PyTorch, HuggingFace, SHAP</div>
+      <div class="d">Found a vulnerability shared across self-supervised pretrained models through common feature learning, and built a data-driven defense detecting benign vs. adversarial examples across four attack types at &gt;90% accuracy.</div>
+    </div>
+    <div class="pub">
+      <div class="t">Wind Power Forecasting with LSTM, TCN &amp; Transformer Models</div>
+      <div class="m">Deep learning · time-series</div>
+      <div class="d">Implemented and compared sequence models for single-step single-point wind power forecasting, achieving above 90% accuracy.</div>
+    </div>
+    <div class="pub">
+      <div class="t">Urdu Sign Language Recognition</div>
+      <div class="m">MediaPipe · OpenCV · ResNet50</div>
+      <div class="d">Built an image-classification pipeline for Urdu sign language recognition with over 93% accuracy.</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      The best way to reach me is by email at
+      <a href="mailto:hammadalikhan2002@gmail.com">hammadalikhan2002@gmail.com</a>.
+      I am also on
+      <a href="https://github.com/hammaad2002" target="_blank" rel="noopener">GitHub</a> and
+      <a href="https://www.linkedin.com/in/hammad02" target="_blank" rel="noopener">LinkedIn</a>.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © <span id="yr"></span> Hammad Ali Khan · Karachi, PK ·
+    <a href="mailto:hammadalikhan2002@gmail.com">hammadalikhan2002@gmail.com</a>
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
