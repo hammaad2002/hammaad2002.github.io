@@ -4,9 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Hammad Ali Khan — Machine Learning &amp; Computer Vision</title>
-<meta name="description" content="Hammad Ali Khan — Machine learning and computer vision researcher working on robustness, adversarial ML, and self-supervised models." />
+<meta name="description" content="Hammad Ali Khan — machine learning and computer vision, working on adversarial robustness, robust perception, and efficient inference." />
 <meta property="og:title" content="Hammad Ali Khan" />
-<meta property="og:description" content="Machine Learning & Computer Vision · Robustness and adversarial ML." />
+<meta property="og:description" content="Adversarial robustness, robust perception, and efficient inference for autonomous systems." />
 <meta property="og:type" content="profile" />
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
@@ -107,6 +107,7 @@
       <a href="#research">Research</a>
       <a href="#experience">Experience</a>
       <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -116,20 +117,27 @@
   <section class="hero" id="top" style="border-top:none">
     <h1>Hammad Ali Khan</h1>
     <p class="role">
-      Machine learning and computer vision practitioner working on the <strong>robustness and reliability</strong>
-      of deep learning systems — adversarial ML, self-supervised models, and real-world deployment.
+      Machine learning and computer vision practitioner working on <strong>adversarial robustness</strong>,
+      robust perception under domain shift, and <strong>efficient inference</strong> for autonomous systems.
     </p>
     <div class="pills">
       <span class="pill">Adversarial ML &amp; Robustness</span>
-      <span class="pill">Self-Supervised Learning</span>
+      <span class="pill">Robust Perception</span>
+      <span class="pill">Efficient Inference</span>
       <span class="pill">Computer Vision</span>
-      <span class="pill">Domain Generalization</span>
-      <span class="pill">Autonomous Driving / Perception</span>
+      <span class="pill">Autonomous Driving</span>
     </div>
     <div class="links">
       <a href="mailto:hammadalikhan2002@gmail.com">
         <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
         hammadalikhan2002@gmail.com
+      </a>
+      <a href="tel:+923492019703">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M6 4h3l2 4-2 1a12 12 0 0 0 6 6l1-2 4 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg>
+        +92 349 2019703
+      </a>
+      <a href="https://orcid.org/0009-0001-9505-3580" target="_blank" rel="noopener">
+        ORCID 0009-0001-9505-3580
       </a>
       <a href="https://github.com/hammaad2002" target="_blank" rel="noopener">
         <svg class="icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6 0C7.2 4.3 6.1 4.6 6.1 4.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.7 11c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V23"/></svg>
@@ -157,10 +165,11 @@
     </p>
     <p>
       I am most drawn to a simple question: when do modern models actually fail, and how do we make them
-      hold up under shift, perturbation, and incomplete information? My undergraduate research uncovered a
-      transferable adversarial vulnerability shared across self-supervised speech models and then built a
-      signal-processing-driven defense to detect those attacks. In industry, I now build and harden perception
-      pipelines for autonomous-driving systems, where robustness is not optional.
+      hold up under shift, perturbation, and incomplete information? My final-year project, supervised by
+      Dr. Muhammad Ali Baig, showed that adversarial examples crafted against wav2vec 2.0 transfer to other
+      self-supervised speech models at roughly 80% attack success, and built a detection defence that
+      separates four attack families at over 90% accuracy. At Covolv.ai I now work on robust perception and
+      efficient inference for autonomous driving.
     </p>
   </section>
 
@@ -168,20 +177,20 @@
     <h2>Research Interests</h2>
     <div class="grid">
       <div class="card">
-        <h3>Robustness &amp; Adversarial ML</h3>
-        <p>Discovering and quantifying failure modes of deep models, and designing defenses against adversarial and natural perturbations.</p>
+        <h3>Adversarial Robustness</h3>
+        <p>Attack transferability across architectures, and detection-based defences for learned models.</p>
       </div>
       <div class="card">
-        <h3>Self-Supervised &amp; Pretrained Models</h3>
-        <p>Understanding shared representations in self-supervised models and the vulnerabilities that transfer across them.</p>
+        <h3>Robust Perception</h3>
+        <p>Domain shift with learned image-formation front ends, trained jointly with downstream vision models.</p>
       </div>
       <div class="card">
-        <h3>Domain Generalization</h3>
-        <p>Helping vision models generalize across sensors, styles, and domains without costly retraining — including via differentiable ISP.</p>
+        <h3>Efficient ML Systems</h3>
+        <p>Real-time inference on GPUs and edge accelerators: quantisation and operator-level optimisation.</p>
       </div>
       <div class="card">
         <h3>Perception for Autonomy</h3>
-        <p>Real-time, hardware-aware perception and localization for autonomous-driving stacks, with an emphasis on empirical validation.</p>
+        <p>Reliable perception for autonomous systems, from deployment on ROS 2 to evaluation in simulation.</p>
       </div>
     </div>
   </section>
@@ -193,24 +202,66 @@
       <div class="when">Nov 2023 — Present</div>
       <div>
         <h3>Data Scientist</h3>
-        <div class="org">Covolv.ai</div>
+        <div class="org">Covolv.ai, Karachi — Perception and ML Systems for Autonomous Driving</div>
         <ul>
-          <li>Build Python tooling that analyzes requirements and generates optimized sensor configurations for ADAS features.</li>
-          <li>Migrated performance-critical components from Python to modern C++ for real-time constraints; integrated ICP-based localization into a ROS2 autonomous-driving stack.</li>
-          <li>Deploy ML/DL inference on embedded platforms (Qualcomm AI Engine SDK, OpenCL) and NVIDIA (TensorRT, CUDA), with hardware-aware quantization.</li>
-          <li>Explored differentiable image signal processing (ISP) to improve model generalization across heterogeneous camera sensors.</li>
+          <li>Tested whether a differentiable ISP front end can replace full retraining when a detector trained on nuScenes is deployed on another camera. Joint training of the ISP and detector raised mAP from 86% to 89% and improved low-light detection.</li>
+          <li>Deployed a PyTorch 3D point-cloud detector through ONNX into a custom TensorRT engine, including CUDA plugins for unsupported sparse-convolution operators. ROS 2 inference throughput rose from 3–4 Hz to 10 Hz at FP16.</li>
+          <li>Ported two Autoware perception nodes from TensorRT to Qualcomm hardware. INT8 on the HTP ran twice as fast as GPU.</li>
+          <li>Moved a parking-slot detector from Python/ONNX Runtime to native C++/TensorRT, raising throughput from 6–7 Hz to 15–20 Hz as a composable ROS 2 node in Autoware.</li>
+          <li>Built the company’s first ML training platform: automated EC2 GPU setup and job execution across six instances, cutting per-run setup from 3–4 hours to 20 minutes, with MLflow and DVC.</li>
+          <li>Rebuilt an annotation prototype into a PyQt5 tool with pre-labelling and tracking, cutting per-image labelling effort by 60–70%.</li>
+          <li>Built a multiprocess C++ scenario-analysis engine and CARLA scripts for cut-in, cut-out, junction, and emergency-braking tests, cutting a full sweep from about 8 hours to under 90 minutes.</li>
+          <li>Built a MATLAB pipeline that reconstructs ASAM OpenSCENARIO scenarios from ROS 2 MCAP recordings, and integrated ICP-based LiDAR localisation into the ROS 2 stack.</li>
         </ul>
       </div>
     </div>
 
     <div class="item">
-      <div class="when">2019 — 2023</div>
+      <div class="when">Nov 2023 — Present</div>
       <div>
-        <h3>B.E. Electrical Engineering</h3>
+        <h3>Technical Training and Onboarding</h3>
+        <div class="org">Covolv.ai, Karachi</div>
+        <ul>
+          <li>Taught newly hired graduate engineers modern C++, embedded C, and deployment-oriented quantisation with the Qualcomm QNN SDK.</li>
+          <li>Taught practical C++ debugging with GDB and the fundamentals of writing OpenCL compute kernels.</li>
+          <li>Onboarded a graduate hire onto the auto-annotation tool, and guided a junior engineer through the differentiable ISP workstream.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">Oct 2019 — Aug 2023</div>
+      <div>
+        <h3>B.E., Electrical Engineering</h3>
         <div class="org">NED University of Engineering &amp; Technology, Karachi</div>
         <ul>
-          <li>Final-year research: vulnerability assessment of end-to-end ASR models via adversarial examples.</li>
-          <li>Identified a transferability vulnerability in wav2vec 2.0 (~80% transferred-attack accuracy) and built a signal-processing + ML defense reaching above 90% detection accuracy across four attack types.</li>
+          <li>CGPA: 3.283/4.00.</li>
+          <li>Final-year project, supervised by Dr. Muhammad Ali Baig: adversarial robustness of end-to-end ASR models. Team of four; project lead. <a href="https://github.com/hammaad2002/ASRAdversarialAttacks" target="_blank" rel="noopener">Code</a>.</li>
+          <li>Relevant coursework: Digital Signal Processing (A), Computer and Programming (A−), Probability and Random Processes, Feedback Control Systems (A), Linear Control Systems.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">Aug 2022 — Jul 2023</div>
+      <div>
+        <h3>Vulnerability Assessment of End-to-End ASR Models</h3>
+        <div class="org">NEDUET — final-year project</div>
+        <ul>
+          <li>Evaluated FGSM, BIM, and PGD attacks and defences for end-to-end speech recognition in PyTorch.</li>
+          <li>Adversarial examples against wav2vec 2.0 transferred to other self-supervised speech models at roughly 80% attack success.</li>
+          <li>A detection defence combining signal-processing features, gradient-boosted trees, and SHAP separated four attack families at over 90% accuracy.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">2022 — 2023</div>
+      <div>
+        <h3>Very-Short-Term Solar Irradiance Forecasting</h3>
+        <div class="org">NEDUET</div>
+        <ul>
+          <li>Compared RNN, LSTM, GRU, and TCN models on a Karachi dataset. The LSTM reached R² = 0.993. First and corresponding author.</li>
         </ul>
       </div>
     </div>
@@ -218,27 +269,53 @@
   </section>
 
   <section id="publications">
-    <h2>Selected Publications &amp; Projects</h2>
+    <h2>Publications</h2>
+    <div class="pub">
+      <div class="t"><a href="https://doi.org/10.3390/engproc2023046015" target="_blank" rel="noopener">Solar Irradiance Forecasting Using Deep Learning Techniques</a></div>
+      <div class="m">H. A. Khan, M. Alam, H. A. Rizvi, and A. Munir · Engineering Proceedings, vol. 46, no. 1, art. 15, 2023</div>
+      <div class="d">First and corresponding author. Compared RNN, LSTM, GRU, and TCN models for very-short-term solar irradiance forecasting. On the Karachi dataset the LSTM reached R² = 0.993.</div>
+    </div>
+  </section>
+
+  <section id="talks">
+    <h2>Talks</h2>
+    <div class="pub">
+      <div class="t">Adversarial Attacks on Deep Learning Systems</div>
+      <div class="m">IEEC 2023, Karachi, August 2023</div>
+      <div class="d">Delivered in place of the invited speaker, Dr. Muhammad Ali Baig, at his request.</div>
+    </div>
     <div class="pub">
       <div class="t">Solar Irradiance Forecasting Using Deep Learning Techniques</div>
-      <div class="m">Conference paper · RNN / LSTM / GRU / TCN comparison</div>
-      <div class="d">Comparative analysis of state-of-the-art models for very short-term solar irradiance forecasting; LSTM achieved a 99.3% R² on the Karachi dataset.</div>
+      <div class="m">8th International Electrical Engineering Conference (IEEC 2023), Karachi, August 2023</div>
+      <div class="d">Presenting author.</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Selected Projects</h2>
+    <div class="pub">
+      <div class="t"><a href="https://github.com/hammaad2002/CRDNN_Model" target="_blank" rel="noopener">CRDNN End-to-End Speech Recognition</a></div>
+      <div class="m">Dec 2022 — Jan 2023</div>
+      <div class="d">A convolutional–recurrent–DNN ASR model trained end-to-end, reaching 5.2% word error rate after fine-tuning on 10 minutes of audio.</div>
     </div>
     <div class="pub">
-      <div class="t">Adversarial Vulnerability of End-to-End ASR Models (Final Year Project)</div>
-      <div class="m">Team lead · PyTorch, HuggingFace, SHAP</div>
-      <div class="d">Found a vulnerability shared across self-supervised pretrained models through common feature learning, and built a data-driven defense detecting benign vs. adversarial examples across four attack types at &gt;90% accuracy.</div>
+      <div class="t"><a href="https://github.com/alphaameer007/RHM_FYP" target="_blank" rel="noopener">Wind Power Forecasting</a></div>
+      <div class="m">Aug 2022 — Jul 2023</div>
+      <div class="d">LSTM, TCN, and Transformer models for single-step wind power forecasting. All three exceeded 90% accuracy after tuning, against a statistical baseline.</div>
     </div>
     <div class="pub">
-      <div class="t">Wind Power Forecasting with LSTM, TCN &amp; Transformer Models</div>
-      <div class="m">Deep learning · time-series</div>
-      <div class="d">Implemented and compared sequence models for single-step single-point wind power forecasting, achieving above 90% accuracy.</div>
+      <div class="t"><a href="https://github.com/hammaad2002/DSP-OEL" target="_blank" rel="noopener">Harmonic Analysis of Non-Linear Loads</a></div>
+      <div class="m">Oct 2021 — Feb 2022</div>
+      <div class="d">Captured non-linear load current on a 220 V, 50 Hz mains circuit and characterised harmonic distortion in MATLAB.</div>
     </div>
-    <div class="pub">
-      <div class="t">Urdu Sign Language Recognition</div>
-      <div class="m">MediaPipe · OpenCV · ResNet50</div>
-      <div class="d">Built an image-classification pipeline for Urdu sign language recognition with over 93% accuracy.</div>
-    </div>
+  </section>
+
+  <section id="service">
+    <h2>Service</h2>
+    <p>
+      Community service volunteer with Hunarmand NGO and the Seaview Clean-Up Drive, Karachi (Sep 2021):
+      a donation drive and activity programme for 60–70 children, and an eight-hour coastal clean-up with 31 volunteers.
+    </p>
   </section>
 
   <section id="contact">
